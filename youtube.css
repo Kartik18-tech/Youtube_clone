@@ -1,0 +1,61 @@
+
+        p
+        {
+            font-family: Roboto,Arial;
+        }
+        .c1{
+            display:inline-block;
+            
+            vertical-align:top;
+            
+        }
+        .i1{
+           
+            width : 300px;
+            display:block;
+            margin-bottom: 10px;
+        }
+       
+        .s
+        {
+            padding : 10px;
+            display: block;
+        }
+        .v1
+        {
+            margin-top: 0;
+            font-weight: bold;
+        }
+        .i2
+        {
+            width:280px;
+        }
+        .chn-pic
+        {
+           
+          
+         
+        }
+        .vid-info
+        {
+            
+           width:280px;
+        }
+        .a1{
+            font-size: 15px;
+            color: grey;
+            margin-bottom: 5px;
+        }
+        .d1
+        {
+            margin-top: 2px;
+            color:grey;
+        }
+.prof-pic{
+width:40px;
+border-radius:50px;
+}
+.v1-grid{
+    display:grid;
+    grid-template-columns : 50px 1fr;
+}
